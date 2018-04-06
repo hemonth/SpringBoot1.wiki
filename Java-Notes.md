@@ -8,7 +8,7 @@
 * Needless Repetition: Copy and paste away
 * Opacity: Hard to understand.
 ----------------------------------------------------------------------
-* Garbage Collection:
+# Garbage Collection:
 * Garbage Collection is a feature that saves quite a bit of work and reduces possibility of memory related errors
 * Cleaning up memory is automatic but Cleaning up resources(Files, Database connections) is not automatic
 * How to write Garbage Collection code for external resources??
